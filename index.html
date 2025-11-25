@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskAlly – AI Support for Small Businesses</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav-container">
+    <div class="logo">
+      <img src="logo.png" alt="TaskAlly Logo">
+    </div>
+
+    <nav id="navMenu">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="container hero-container">
+
+    <!-- Left Column -->
+    <div class="hero-text">
+      <span class="hero-subtitle">AI-Powered Business Automation</span>
+      <h1 class="hero-heading">
+        Automate Calls, Bookings, Messages & Admin Tasks Effortlessly
+      </h1>
+      <p class="hero-description">
+        TaskAlly handles your business operations in the background so you can focus on growth.
+        No dashboards, no apps — just smooth automation.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Get Started</a>
+        <a href="#services" class="btn-secondary">Learn More</a>
+      </div>
+
+      <div class="hero-features">
+        <!-- <div class="feature">
+          <i class="fa-solid fa-phone"></i>
+          <span>Automated Calls</span>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span>Smart Bookings</span>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-message"></i>
+          <span>Message Management</span>
+        </div>
+        <div class="feature">
+          <i class="fa-solid fa-gears"></i>
+          <span>Admin Automation</span>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Right Column -->
+    <div class="hero-image">
+      <img src="hero.png" alt="AI Automation Illustration">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container about-container">
+
+    <!-- Left Column -->
+    <div class="about-text">
+
+      <span class="about-title">
+        <i class="fa-solid fa-circle-info"></i> About Us
+      </span>
+
+      <h2 class="about-heading">
+        Smart Automation Designed for Small Businesses
+      </h2>
+
+      <p class="about-description">
+        TaskAlly helps you automate calls, bookings, messages and admin tasks — 
+        without requiring you to learn any software or dashboards. 
+        We set everything up and manage the tools for you, so your business runs 
+        smoother while you stay focused on what matters.
+      </p>
+
+      <div class="about-features">
+        <p><i class="fa-solid fa-check-circle"></i> No complicated apps to manage</p>
+        <p><i class="fa-solid fa-check-circle"></i> AI that works quietly in the background</p>
+        <p><i class="fa-solid fa-check-circle"></i> Human-supported automation</p>
+      </div>
+
+      <a href="#contact" class="btn-about">Learn More</a>
+    </div>
+
+    <!-- Right Column -->
+    <div class="about-image">
+      <img src="about.png" alt="About TaskAlly">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">
+      Smart automation tools designed to support your business without adding complexity.
+    </p>
+
+    <div class="service-grid">
+
+      <!-- Service Card 1 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-phone-volume"></i>
+        </div>
+        <h3>AI Call Handling</h3>
+        <p>
+          Let AI attend calls, respond instantly, and manage client queries while you focus on your business.
+        </p>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-calendar-check"></i>
+        </div>
+        <h3>Automated Booking</h3>
+        <p>
+          Smart scheduling system that handles client bookings, reminders, and confirmations automatically.
+        </p>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-comments"></i>
+        </div>
+        <h3>Message Management</h3>
+        <p>
+          AI-powered messaging to answer inquiries, follow-ups, and routine communication in real time.
+        </p>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-gear"></i>
+        </div>
+        <h3>Admin Automation</h3>
+        <p>
+          Automate repetitive admin tasks like reminders, confirmations, and data entry without lifting a finger.
+        </p>
+      </div>
+
+      <!-- Service Card 5 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-network-wired"></i>
+        </div>
+        <h3>Workflow Integration</h3>
+        <p>
+          We connect your tools and apps so everything works together seamlessly in the background.
+        </p>
+      </div>
+
+      <!-- Service Card 6 -->
+      <div class="service-box">
+        <div class="service-icon">
+          <i class="fa-solid fa-robot"></i>
+        </div>
+        <h3>AI Assistant Setup</h3>
+        <p>
+          Customized AI tools that run behind the scenes to support your daily operations effortlessly.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PRICING ================= -->
+<section id="pricing">
+  <div class="container">
+    <h2 class="section-title">Pricing Plans</h2>
+
+    <div class="pricing-wrapper">
+
+      <!-- Price Box 1 -->
+      <div class="price-box">
+        <div class="price-header">
+          <h3>Starter</h3>
+          <p>Perfect for freelancers and solo owners</p>
+        </div>
+
+        <div class="price-amount">
+          <span class="currency">$</span>49<span class="month">/mo</span>
+        </div>
+
+        <ul class="price-features">
+          <li><i class="fa-solid fa-phone-volume"></i> AI Call Handling</li>
+          <li><i class="fa-solid fa-calendar-check"></i> Booking Automation</li>
+          <li><i class="fa-solid fa-comments"></i> Message Responses</li>
+        </ul>
+
+        <a href="pricing.html" class="btn-price">Get Started</a>
+      </div>
+
+
+      <!-- Featured Price Box -->
+      <div class="price-box featured-price">
+        <div class="badge">Most Popular</div>
+
+        <div class="price-header">
+          <h3>Professional</h3>
+          <p>Best choice for growing small businesses</p>
+        </div>
+
+        <div class="price-amount">
+          <span class="currency">$</span>89<span class="month">/mo</span>
+        </div>
+
+        <ul class="price-features">
+          <li><i class="fa-solid fa-phone-volume"></i> Everything in Starter</li>
+          <li><i class="fa-solid fa-gear"></i> Advanced Admin Tasks</li>
+          <li><i class="fa-solid fa-headset"></i> Priority Support</li>
+        </ul>
+
+        <a href="pricing.html" class="btn-price btn-featured">Choose Plan</a>
+      </div>
+
+
+      <!-- Price Box 3 -->
+      <div class="price-box">
+        <div class="price-header">
+          <h3>Premium</h3>
+          <p>Full automation for busy companies</p>
+        </div>
+
+        <div class="price-amount">
+          <span class="currency">$</span>129<span class="month">/mo</span>
+        </div>
+
+        <ul class="price-features">
+          <li><i class="fa-solid fa-robot"></i> Full AI Automation Suite</li>
+          <li><i class="fa-solid fa-wrench"></i> Custom AI Setup</li>
+          <li><i class="fa-solid fa-user-tie"></i> Dedicated Manager</li>
+        </ul>
+
+        <a href="pricing.html" class="btn-price">Get Started</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section id="why-choose">
+  <div class="container">
+
+    <h2 class="section-title">Why Choose TaskAlly?</h2>
+    <p class="section-subtitle">
+      We combine smart automation with real support so you can run your business with less stress.
+    </p>
+
+    <div class="why-grid">
+
+      <!-- Card 1 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
+        <h3>Fast & Automated</h3>
+        <p>
+          Your tasks run instantly behind the scenes, handled by advanced AI tools built for speed.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-shield-heart"></i>
+        </div>
+        <h3>Reliable Support</h3>
+        <p>
+          We monitor and maintain tools for you, ensuring your systems run smoothly every single day.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+        <h3>Human + AI Hybrid</h3>
+        <p>
+          Automation where it helps, real human oversight where it matters — the perfect balance.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h3>Easy to Use</h3>
+        <p>
+          No dashboards, no complicated apps. We set up everything for you and manage it on autopilot.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <h3>Custom Workflows</h3>
+        <p>
+          We build personalized automations based on your unique business processes.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="why-box">
+        <div class="why-icon">
+          <i class="fa-solid fa-face-smile"></i>
+        </div>
+        <h3>Stress-Free Operations</h3>
+        <p>
+          Let the tools handle the routine tasks while you focus on what really matters — growth.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= TESTIMONIALS ================= -->
+<section id="testimonials">
+  <div class="container">
+
+    <h2 class="section-title">What Clients Say</h2>
+    <p class="section-subtitle">
+      Business owners trust TaskAlly to simplify daily operations and boost productivity.
+    </p>
+
+    <div class="testi-grid">
+
+      <!-- Testimonial 1 -->
+      <div class="testi-box">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+
+        <p class="testi-text">
+          “TaskAlly has transformed my business. Calls and bookings run automatically,
+          and I never miss a client message anymore.”
+        </p>
+
+        <div class="testi-profile">
+          <img src="https://i.pravatar.cc/100?img=12" alt="Client">
+          <div>
+            <h4>Sarah Mitchell</h4>
+            <span>Salon Owner</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testi-box">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+
+        <p class="testi-text">
+          “I love that everything works in the background. No dashboards needed.
+          Their support team is also incredibly helpful.”
+        </p>
+
+        <div class="testi-profile">
+          <img src="https://i.pravatar.cc/100?img=32" alt="Client">
+          <div>
+            <h4>David Thompson</h4>
+            <span>Repair Service Owner</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testi-box">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+
+        <p class="testi-text">
+          “A perfect blend of AI automation and human oversight. My business runs smoother
+          than ever before. Highly recommended!”
+        </p>
+
+        <div class="testi-profile">
+          <img src="https://i.pravatar.cc/100?img=5" alt="Client">
+          <div>
+            <h4>Emily Carter</h4>
+            <span>Consultant</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container contact-container">
+
+    <!-- Left Column -->
+    <div class="contact-info">
+
+      <h2 class="contact-title">Get in Touch</h2>
+      <p class="contact-subtitle">
+        Have questions or want to get started?  
+        We’re here to help you automate your business with ease.
+      </p>
+
+      <div class="contact-detail">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <h4>Phone</h4>
+          <p>+1 (234) 567-890</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <p>support@taskally.com</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <h4>Office</h4>
+          <p>123 Business Lane, California, USA</p>
+        </div>
+      </div>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Right Column -->
+    <div class="contact-form-box">
+      <form class="contact-form">
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-user"></i> Your Name</label>
+          <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-envelope"></i> Email Address</label>
+          <input type="email" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-phone"></i> Phone Number</label>
+          <input type="text" placeholder="Enter your number">
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-message"></i> Message</label>
+          <textarea placeholder="Write your message..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-contact">Send Message</button>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer id="footer">
+  <div class="footer-container">
+
+    <!-- Column 1: Logo & Description -->
+    <div class="footer-col">
+      <img src="logo.png" alt="TaskAlly Logo" class="footer-logo">
+      <p>
+        TaskAlly automates calls, bookings, messages, and admin tasks so your business can run smoothly.
+      </p>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Services -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">AI Call Handling</a></li>
+        <li><a href="#services">Automated Booking</a></li>
+        <li><a href="#services">Message Management</a></li>
+        <li><a href="#services">Admin Automation</a></li>
+        <li><a href="#services">Workflow Integration</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Contact Info -->
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p><i class="fa-solid fa-phone"></i> +1 (234) 567-890</p>
+      <p><i class="fa-solid fa-envelope"></i> support@taskally.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> 123 Business Lane, California, USA</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 TaskAlly. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+<script>
+function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

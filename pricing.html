@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskAlly Pricing</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style >
+    /* ================= GENERAL ================= */
+body {
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #0F2D4A;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================= HEADER ================= */
+#header {
+  background: #fff;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #0F2D4A;
+  font-weight: 600;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ================= PAGE HERO ================= */
+#page-hero {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #E6F9F9, #F5FBFC);
+  text-align: center;
+}
+
+.page-hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0F2D4A;
+  margin-bottom: 20px;
+}
+
+.page-hero-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ================= PRICING SECTION ================= */
+#pricing {
+  padding: 100px 20px;
+  background: #F8FAFA;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: #0F2D4A;
+  font-weight: 700;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Pricing Card */
+.pricing-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  transition: 0.35s ease;
+}
+
+.pricing-card.popular {
+  border: 2px solid #39B8B6;
+  transform: scale(1.05);
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+.plan-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.plan-price {
+  font-size: 2.2rem;
+  color: #39B8B6;
+  margin-bottom: 30px;
+}
+
+.plan-price span {
+  font-size: 1rem;
+  color: #555;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.plan-features li {
+  font-size: 1rem;
+  color: #444;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plan-features li i {
+  color: #39B8B6;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #39B8B6;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #2b8a89;
+}
+
+/* ================= FAQ Section ================= */
+#pricing-faq {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-container h2 {
+  font-size: 2rem;
+  color: #0F2D4A;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.faq-item {
+  margin-bottom: 30px;
+}
+
+.faq-item h4 {
+  font-size: 1.2rem;
+  color: #39B8B6;
+  margin-bottom: 10px;
+}
+
+.faq-item p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* ================= CTA Section ================= */
+#pricing-cta {
+  padding: 80px 20px;
+  background: #0F2D4A;
+  color: #fff;
+  text-align: center;
+}
+
+#pricing-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+#pricing-cta .btn-lg {
+  padding: 18px 40px;
+  font-size: 1.1rem;
+}
+
+/* ================= FOOTER ================= */
+#footer {
+  background: #F5FBFC;
+  padding: 60px 20px 30px;
+  color: #0F2D4A;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.footer-social a {
+  margin-right: 10px;
+  color: #0F2D4A;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.footer-social a:hover {
+  color: #39B8B6;
+}
+
+.footer-col h4 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #0F2D4A;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  color: #39B8B6;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 992px) {
+  .pricing-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<header id="header">
+  <div class="container header-container">
+    <a href="index.html" class="logo">
+      <img src="logo.png" alt="TaskAlly Logo">
+    </a>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </div>
+</header>
+
+<!-- Hero / Page Intro -->
+<section id="page-hero">
+  <div class="container page-hero-container">
+    <h1 class="page-hero-title">Simple, Transparent Pricing</h1>
+    <p class="page-hero-subtitle">
+      Choose a plan that fits your business. No hidden fees, just effortless automation.
+    </p>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing">
+  <div class="container pricing-container">
+    <h2 class="section-title">Our Pricing Plans</h2>
+    <p class="section-subtitle">
+      Affordable options to get your small business automated.
+    </p>
+
+    <div class="pricing-grid">
+
+      <!-- Basic Plan -->
+      <div class="pricing-card">
+        <h3 class="plan-title">Basic</h3>
+        <p class="plan-price">$29<span>/month</span></p>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-phone"></i> Automated Calls</li>
+          <li><i class="fa-solid fa-calendar-check"></i> Smart Bookings</li>
+          <li><i class="fa-solid fa-message"></i> Message Management</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Get Started</a>
+      </div>
+
+      <!-- Standard Plan -->
+      <div class="pricing-card popular">
+        <h3 class="plan-title">Standard</h3>
+        <p class="plan-price">$59<span>/month</span></p>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-phone"></i> Automated Calls</li>
+          <li><i class="fa-solid fa-calendar-check"></i> Smart Bookings</li>
+          <li><i class="fa-solid fa-message"></i> Message Management</li>
+          <li><i class="fa-solid fa-gears"></i> Admin Automation</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Get Started</a>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="pricing-card">
+        <h3 class="plan-title">Premium</h3>
+        <p class="plan-price">$99<span>/month</span></p>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-phone"></i> Automated Calls</li>
+          <li><i class="fa-solid fa-calendar-check"></i> Smart Bookings</li>
+          <li><i class="fa-solid fa-message"></i> Message Management</li>
+          <li><i class="fa-solid fa-gears"></i> Admin Automation</li>
+          <li><i class="fa-solid fa-chart-line"></i> Workflow Integration</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Get Started</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ / Notes Section -->
+<section id="pricing-faq">
+  <div class="container faq-container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h4>Can I change my plan later?</h4>
+      <p>Yes, you can upgrade or downgrade your plan anytime from your account.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do you charge setup fees?</h4>
+      <p>No, TaskAlly sets up everything for you with no hidden fees.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is there a free trial?</h4>
+      <p>Yes, you can start with a 7-day free trial to see how TaskAlly works for your business.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section id="pricing-cta">
+  <div class="container cta-container">
+    <h2>Ready to automate your business?</h2>
+    <a href="#contact" class="btn-primary btn-lg">Get Started Today</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <img src="logo.png" alt="TaskAlly Logo" class="footer-logo">
+      <p>TaskAlly automates calls, bookings, messages, and admin tasks so your business can run smoothly.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">AI Call Handling</a></li>
+        <li><a href="#services">Automated Booking</a></li>
+        <li><a href="#services">Message Management</a></li>
+        <li><a href="#services">Admin Automation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p><i class="fa-solid fa-phone"></i> +1 (234) 567-890</p>
+      <p><i class="fa-solid fa-envelope"></i> support@taskally.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> 123 Business Lane, California, USA</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 TaskAlly. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // Simple Hamburger Toggle
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
